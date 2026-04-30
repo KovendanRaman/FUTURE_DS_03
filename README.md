@@ -3,6 +3,10 @@
 ## 📌 Project Overview
 This project analyzes a bank marketing campaign to identify customer conversion stages and pinpoint lead drop-off points. The objective was to transform raw marketing data into an executive-level dashboard providing actionable insights for revenue growth and campaign efficiency.
 
+# Marketing Funnel & Conversion Performance Analysis
+
+![Marketing Funnel Dashboard](Dashboard_Screenshot.png)
+
 ## 📊 Live Interactive Dashboard
 You can view the interactive Power BI dashboard here:  
 [Live Power BI Report](https://app.powerbi.com/view?r=eyJrIjoiOWVmMzMyOTQtNzZmZS00MzVmLWE1MWItZGY5NGNiZGFlYjBmIiwidCI6IjRiMWI5MDhjLTU1ODItNDM3Ny1iYTA3LWEzNmQ2NWUzNDkzNCIsImMiOjh9)
